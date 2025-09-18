@@ -1,0 +1,4 @@
+Starting script at 18-09-2025 21:23:06.58 
+Activating virtual environment 
+2025-09-18 21:23:07,034 - INFO - Successfully loaded schedule.xlsx.
+2025-09-18 21:23:07,034 - INFO - No part-time shifts scheduled for Thursday.
