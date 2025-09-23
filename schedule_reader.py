@@ -14,7 +14,9 @@ def process_schedule(config, send_notification_email):
         found_shift_today = False
 
         # Check if it's 11:00 AM IST to send the daily notification
-        if current_datetime.hour == 11 and current_datetime.minute == 0:
+        logging.info(f"Current datetime (raw): {current_datetime}")
+        if current_datetime.hour == 13: and current_datetime.minute == 0:
+            logging.info("Entered 15 PM notification block")
             for row in sheet.iter_rows(min_row=2, values_only=True):
                 weekday, hours, shift_start_str = row
                 if not weekday:
